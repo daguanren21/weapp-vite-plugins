@@ -1,0 +1,7 @@
+node_modules
+dist
+.weapp-vite
+.turbo
+.DS_Store
+*.log
+coverage

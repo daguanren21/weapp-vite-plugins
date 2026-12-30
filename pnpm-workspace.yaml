@@ -1,0 +1,25 @@
+packages:
+  - packages/*
+  - apps/*
+
+allowBuilds:
+  '@nutui/nutui-react-taro': false
+  '@parcel/watcher': false
+  '@swc/core': true
+  core-js: false
+  core-js-pure: false
+  esbuild: false
+  oxc-resolver: true
+  rolldown: true
+  sharp: false
+
+minimumReleaseAgeExclude:
+  - '@mpcore/simulator@1.4.3'
+  - '@mpcore/test@1.4.3'
+  - '@weapp-vite/ast@7.16.2'
+  - '@weapp-vite/language-service@0.1.14'
+  - '@weapp-vite/web@2.4.2'
+  - '@wevu/compiler@7.16.2'
+  - rolldown-require@2.1.13
+  - weapp-vite@7.16.2
+  - wevu@7.16.2
